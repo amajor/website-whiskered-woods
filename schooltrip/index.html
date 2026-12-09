@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help Send Our Bakers to NYC | The Whiskered Woods</title>
+<meta name="description" content="Our two young bakers are raising money for an educational school trip to New York City in May. Order custom bakes or hire them for snow shoveling, gift wrapping, car detailing and more.">
+
+<!-- Facebook / link-preview tags. Add a photo (no kids' faces) at /assets/schooltrip-share.jpg, ~1200x630, then uncomment og:image. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Help send two young bakers to New York City">
+<meta property="og:description" content="Order custom scones, cookies or sourdough, or hire our kids for snow shoveling, gift wrapping, car detailing and more, all for their May school trip.">
+<meta property="og:url" content="https://whiskeredwoods.com/schooltrip/">
+<!-- <meta property="og:image" content="https://whiskeredwoods.com/assets/schooltrip-share.jpg"> -->
+
+<style>
+  :root{
+    --cream:#f8f2e7; --paper:#fffaf2; --forest:#2f4a3a; --forest-2:#3f6150;
+    --rust:#b5562b; --rust-2:#9a4622; --ink:#2b2622; --muted:#6b6259; --line:#e4d8c4;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    font-size:18px;line-height:1.6}
+  .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--rust-2)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+
+  header.hero{background:var(--forest);color:#f4ecdc;position:relative;overflow:hidden}
+  .hero .wrap{padding-top:56px;padding-bottom:150px;position:relative;z-index:2}
+  .eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#e9b48f;font-weight:600}
+  .hero h1{font-size:clamp(2rem,5.5vw,3.3rem);line-height:1.1;margin:.35em 0 .4em;font-weight:600;max-width:15ch}
+  .hero p.lead{font-size:1.15rem;max-width:40em;margin:0 0 1.6em;color:#e8dfcc}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:1rem}
+  .btn-primary{background:var(--rust);color:#fff}
+  .btn-primary:hover{background:var(--rust-2)}
+  .btn-ghost{border:2px solid #e8dfcc;color:#f4ecdc}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .btn-outline{border:2px solid var(--forest);color:var(--forest)}
+  .btn-outline:hover{background:var(--forest);color:#fff}
+  .skyline{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:150px;z-index:1}
+
+  .goal{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 24px;margin:-48px auto 0;position:relative;z-index:3;max-width:980px}
+  .goal-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
+  .goal strong{font-size:1.4rem;color:var(--forest)}
+  .bar{height:14px;background:#ece2d1;border-radius:999px;overflow:hidden;margin-top:10px}
+  .bar span{display:block;height:100%;background:linear-gradient(90deg,var(--forest-2),var(--rust));border-radius:999px;width:0;transition:width 1.2s ease}
+
+  section{padding:56px 0 8px}
+  h2{font-size:clamp(1.6rem,3.6vw,2.2rem);color:var(--forest);margin:0 0 .3em;line-height:1.2}
+  .sub{color:var(--muted);margin:0 0 1.6em;max-width:42em}
+
+  .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .way{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .way .num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;
+    background:var(--forest);color:#fff;font-weight:700;font-size:.95rem;margin-bottom:8px}
+  .way h3{margin:.1em 0 .3em;font-size:1.15rem}
+  .way p{margin:0;color:var(--muted);font-size:1rem}
+
+  .menu-note{background:#e3ece5;border-radius:var(--radius);padding:18px 22px;margin:0 0 22px;
+    display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+  .menu-note p{margin:0;max-width:36em;font-size:1rem}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column}
+  .card .tag{align-self:flex-start;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;
+    color:var(--rust-2);background:#f6e2d4;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+  .card h3{margin:0 0 .25em;font-size:1.3rem;color:var(--forest)}
+  .card p{margin:0 0 .8em;font-size:1rem}
+  .card .price{margin-top:auto;font-weight:600;color:var(--ink);font-size:.95rem}
+
+  .helper{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .helper h3{margin:0 0 .2em;color:var(--forest);font-size:1.35rem}
+  .helper .who{color:var(--muted);font-size:.95rem;margin:0 0 .9em}
+  .helper ul{list-style:none;padding:0;margin:0}
+  .helper li{padding:10px 0;border-top:1px dashed var(--line);font-size:1rem}
+  .helper li:first-child{border-top:0}
+  .helper li b{display:block}
+  .helper li span.d{color:var(--muted);font-size:.92rem;display:block}
+  .helper li span.p{font-size:.88rem;font-weight:600;color:var(--rust-2)}
+  .when{float:right;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--forest-2);
+    background:#e3ece5;padding:3px 8px;border-radius:999px;margin-left:8px}
+  .helper.together{margin-bottom:18px}
+  .together ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));column-gap:28px}
+  .together li:nth-child(2){border-top:0}
+  @media (max-width:620px){.together li:nth-child(2){border-top:1px dashed var(--line)}}
+  .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+
+  .cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .month{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .month h4{margin:0 0 .4em;color:var(--rust-2);font-size:1.05rem}
+  .month ul{margin:0;padding-left:1.1em;font-size:.95rem;color:var(--ink)}
+
+  .contact{background:var(--forest);color:#f4ecdc;border-radius:var(--radius);padding:32px;margin-top:8px}
+  .contact h2{color:#fff}
+  .contact p{color:#e8dfcc}
+  .contact ol{margin:0 0 1.4em;padding-left:1.2em;color:#f4ecdc}
+  .contact ol li{margin:.3em 0}
+  .email{font-size:1.25rem;font-weight:700;color:#fff;word-break:break-all}
+  .pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:18px 0 6px}
+  .pay div{background:rgba(255,255,255,.08);border-radius:10px;padding:12px 14px;font-size:.95rem;color:#f4ecdc}
+  .pay b{color:#fff;display:block}
+
+  .fine{font-size:.88rem;color:var(--muted);padding:40px 0 60px}
+  .fine p{margin:.5em 0}
+  footer{border-top:1px solid var(--line);text-align:center;padding:24px 0 40px;color:var(--muted);font-size:.9rem}
+  footer a{color:var(--forest)}
+
+  @media (max-width:560px){
+    body{font-size:17px}
+    .hero .wrap{padding-top:40px;padding-bottom:120px}
+    .skyline{height:110px}
+    .goal{margin:-36px 16px 0}
+    .contact{padding:24px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow sans">The Whiskered Woods &middot; Trip Fund</div>
+    <h1>Help send two young bakers to New York City</h1>
+    <p class="lead">Our kids, who bake the scones, biscuits and chocolate chip cookies you've seen at our markets, are going to New York City this May on an in-person educational trip with their school. They're earning their way there by baking custom orders and taking on jobs around the neighborhood.</p>
+    <div class="btns sans">
+      <a class="btn btn-primary" href="#contact">Place an order or book a job</a>
+      <a class="btn btn-ghost" href="#help">See the jobs</a>
+    </div>
+  </div>
+  <svg class="skyline" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#264034" d="M0 150V96l20-26 18 26 16-40 20 40 16-30 18 30 20-48 22 48 16-28 18 28 22-44 20 44 16-24 18 24 20-38 22 38 18-22 16 22 22-34 20 34 18-20 20 20H560V150Z"/>
+    <path fill="#264034" d="M560 150V102h22V70h18v32h14V54h26v48h12V84h20V40h10V18h6v22h10v62h16V66h28v36h14V48h22v54h18V78h24v24h12V60h30v42h20V86h18v16h16V50h24v52h18V74h22v28h20V92h22v10h10V72h26v30h14V58h30v44h16V80h20v22h14V64H1200V150Z"/>
+    <path fill="#f8f2e7" d="M0 150v-14c120-10 240 6 360-2s240-12 360-4 240 10 360 2 120-4 120-4v22Z"/>
+  </svg>
+</header>
+
+<!-- GOAL TRACKER: update the two numbers below as money comes in.
+     Set data-goal="0" to hide the tracker entirely. -->
+<div class="wrap">
+  <div class="goal sans" id="goal" data-goal="1500" data-raised="100">
+    <div class="goal-top">
+      <div><strong id="raised">$100</strong> raised</div>
+      <div>Goal: <b id="goalAmt">$1500</b></div>
+    </div>
+    <div class="bar" role="progressbar" aria-label="Trip fund progress"><span id="fill"></span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section>
+    <h2>About the trip</h2>
+    <p class="sub" style="margin-bottom:0">The kids go to a virtual school based right here in Zeeland. They meet online with real teachers and classmates for live classes, and they join in-person field trips and activities too. This spring they'll take a class on the places they'll visit. Then in May they'll ride a bus to New York City with their teachers, classmates and parent chaperones to see it all in person.</p>
+  </section>
+
+  <section>
+    <h2>Three ways to help</h2>
+    <p class="sub">Every job and every custom order helps the kids pay their way to New York.</p>
+    <div class="ways">
+      <div class="way"><div class="num sans">1</div><h3>Hire the kids</h3><p>Snow shoveling, gift wrapping, garage organizing, car detailing, dog walking and more.</p></div>
+      <div class="way"><div class="num sans">2</div><h3>Order a custom bake</h3><p>Scones, biscuits, cookies or sourdough, baked to order for your table, office or party.</p></div>
+      <div class="way"><div class="num sans">3</div><h3>Share this page</h3><p>Pass it to a neighbor, a coworker or a busy friend who needs a hand.</p></div>
+    </div>
+  </section>
+
+  <section id="help">
+    <h2>Hire the kids</h2>
+    <p class="sub">They're hard workers and they show up. A parent sets up every job and is close by while they work. Prices below are starting points. Email us and we'll send a quote for your job.</p>
+
+    <div class="helper together">
+      <h3>Both kids together</h3>
+      <p class="who">Two sets of hands, done faster</p>
+      <ul>
+        <li><span class="when sans">Winter</span><b>Snow shoveling</b><span class="d">Driveways, walks and steps. Sign up once and they'll come after each storm.</span><span class="p sans">Starting at $20 per driveway</span></li>
+        <li><span class="when sans">Dec</span><b>Gift wrapping</b><span class="d">Drop off your gifts and pick them up wrapped. Bring your own paper or use ours.</span><span class="p sans">Starting at $3 per gift</span></li>
+        <li><span class="when sans">Jan</span><b>Putting away Christmas decor</b><span class="d">Indoor decorations and tree trimmings taken down, wrapped up and boxed for next year.</span><span class="p sans">Starting at $25</span></li>
+        <li><b>Garage organizing &amp; cleaning</b><span class="d">You tell us how you want it, and we'll sort, organize, put things away, sweep and clean. (We don't haul away or dispose of junk.)</span><span class="p sans">Starting at $40</span></li>
+        <li><b>Bottle &amp; can pickup</b><span class="d">Got a garage full of returnables? We'll haul them away, and the 10&cent; deposits go to the trip.</span><span class="p sans">Free. We keep the deposits</span></li>
+        <li><span class="when sans">Spring</span><b>Yard cleanup</b><span class="d">Raking, picking up sticks, clearing garden beds and spring tidying.</span><span class="p sans">Starting at $30</span></li>
+        <li><span class="when sans">Spring</span><b>Window washing</b><span class="d">Inside and out, ground-level windows only.</span><span class="p sans">Starting at $5 per window</span></li>
+        <li><b>Party help</b><span class="d">Setup, serving and cleanup.</span><span class="p sans">Starting at $15/hour each</span></li>
+      </ul>
+    </div>
+
+    <div class="pair">
+      <div class="helper">
+        <h3>Brother</h3>
+        <p class="who">Our teen chocolate chip cookie baker</p>
+        <ul>
+          <li><span class="when sans">Spring</span><b>Car detailing</b><span class="d">Vacuumed, wiped down and windows cleaned, with outside washes once it's warm enough.</span><span class="p sans">Starting at $40 interior</span></li>
+          <li><span class="when sans">Weekly</span><b>Trash can service</b><span class="d">Cans and recycling rolled out to the curb the night before pickup and brought back in by evening the next day, every week. Start anytime, so you don't have to drag them through ice and snow. Zeeland city homes near Main and Central.</span><span class="p sans">Starting at $5 per week</span></li>
+          <li><b>Garage organizing</b><span class="d">Sorting, shelving, putting things away and sweeping up, all done your way. He can work solo on smaller jobs.</span><span class="p sans">Starting at $15/hour</span></li>
+          <li><span class="when sans">Spring</span><b>Lawn mowing</b><span class="d">Book now for the first mows of the season in April and May.</span><span class="p sans">Starting at $25 per mow</span></li>
+        </ul>
+      </div>
+      <div class="helper">
+        <h3>Sister</h3>
+        <p class="who">Our pre-teen scone and biscuit baker</p>
+        <ul>
+          <li><b>Dog walking</b><span class="d">Walks for your dog while you're at work or busy.</span><span class="p sans">Starting at $10 per walk</span></li>
+          <li><b>Pet &amp; plant sitting</b><span class="d">Feeding, watering and bringing in the mail while you're away.</span><span class="p sans">Starting at $12 per visit</span></li>
+          <li><span class="when sans">Feb</span><b>Handmade cards</b><span class="d">Custom Valentine's, birthday and thank-you cards.</span><span class="p sans">Starting at $4 each</span></li>
+          <li><b>Custom gift labels</b><span class="d">Personalized tags and labels for any baked-goods order: teacher gifts, client gifts, party favors.</span><span class="p sans">Starting at $1 per item</span></li>
+          <li><b>Dry mixes</b><span class="d">Baking and drink mixes in gift-ready jars or bags, with her own labels.</span><span class="p sans">Starting at $8</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="bakes">
+    <h2>From the kitchen</h2>
+
+    <div class="menu-note">
+      <p><b>Want something off our regular menu?</b> Our weekly drops and Weekday Bread Lab are on Hotplate. Every order there supports the bakery that's teaching these kids to run a business.</p>
+      <a class="btn btn-outline sans" href="https://www.hotplate.com/whiskeredwoods" target="_blank" rel="noopener">See current drops</a>
+    </div>
+
+    <p class="sub">For something made just for you, the kids take <b>custom orders</b>: your quantity, your date, with custom gift labels if you like. Email us what you want and when you need it, and we'll set up a private Hotplate menu just for you to order and pay through. Please give us a few days' notice. Pickup is in Zeeland.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag sans">Sister's specialty</span>
+        <h3>Scones &amp; Biscuits</h3>
+        <p>She makes every Whiskered Woods scone, and her biscuits are just as good. Good for brunches, teacher gifts, holiday dinners or stocking your freezer.</p>
+        <div class="price sans">Scones from $18 for a box of 4 &middot; Biscuits from $12 for 6</div>
+      </div>
+      <div class="card">
+        <span class="tag sans">Brother's specialty</span>
+        <h3>Chocolate Chip Cookies</h3>
+        <p>The chocolate chip cookies everyone keeps asking about. Order a dozen or two for the office, a party, a care package or yourself.</p>
+        <div class="price sans">Starting at $18 per dozen</div>
+      </div>
+      <div class="card">
+        <span class="tag sans">A family bake</span>
+        <h3>Sourdough</h3>
+        <p>Focaccia, dinner rolls and loaves, made by the kids with Mom's help. A good fit for holiday tables, potlucks and Sunday suppers.</p>
+        <div class="price sans">Breads starting at $12</div>
+      </div>
+      <div class="card">
+        <span class="tag sans">Seasonal</span>
+        <h3>Holiday Treat Boxes</h3>
+        <p>Mixed boxes of scones, cookies and bread for Christmas, Valentine's Day, Easter and Mother's Day. Ready-made gifts for teachers, neighbors and clients.</p>
+        <div class="price sans">Starting at $25</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What's happening when</h2>
+    <p class="sub">Here's the plan from now until the trip in May.</p>
+    <div class="cal">
+      <div class="month"><h4>December</h4><ul><li>Gift wrapping</li><li>Christmas cookie &amp; scone boxes</li><li>Snow shoveling</li><li>Weekly trash can service starts</li></ul></div>
+      <div class="month"><h4>January</h4><ul><li>Putting away Christmas decor</li><li>Garage organizing</li><li>Snow shoveling</li></ul></div>
+      <div class="month"><h4>February</h4><ul><li>Valentine's cookie boxes</li><li>Handmade cards</li><li>Snow shoveling</li></ul></div>
+      <div class="month"><h4>March</h4><ul><li>Bottle &amp; can pickups</li><li>Dog walking</li><li>Pet sitting over spring break</li></ul></div>
+      <div class="month"><h4>April</h4><ul><li>Easter treat boxes</li><li>Yard cleanup</li><li>First lawn mows</li></ul></div>
+      <div class="month"><h4>May</h4><ul><li>Mother's Day boxes</li><li>Car detailing &amp; mowing</li><li>Then off to NYC!</li></ul></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Place an order or book a job</h2>
+      <p>Send us a quick email with:</p>
+      <ol>
+        <li>What you'd like (a custom bake or a job)</li>
+        <li>When you need it</li>
+        <li>Your general area (we serve Zeeland and nearby)</li>
+      </ol>
+      <p>Mom reads every message with the kids. We'll reply with a price, a time and how to pay.</p>
+      <p class="email"><a style="color:#fff" href="mailto:schooltrip@whiskeredwoods.com?subject=NYC%20trip%20fund%20-%20order%20or%20job&amp;body=Hi!%20I'd%20like%20to%3A%0A%0AWhen%3A%0AArea%3A%0A">schooltrip@whiskeredwoods.com</a></p>
+      <div class="pay sans">
+        <div><b>Custom bakes</b>Tell us what you want and when you need it. We'll send a private Hotplate menu for you to order and pay through.</div>
+        <div><b>Jobs</b>Cash, or we'll send Venmo/PayPal details when we confirm.</div>
+      </div>
+      <div class="btns sans" style="margin-top:14px">
+        <a class="btn btn-primary" href="mailto:schooltrip@whiskeredwoods.com?subject=NYC%20trip%20fund%20-%20order%20or%20job&amp;body=Hi!%20I'd%20like%20to%3A%0A%0AWhen%3A%0AArea%3A%0A">Email us</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="fine sans">
+    <p><b>Where the money goes:</b> The kids keep what they earn from jobs, and it all goes into their trip fund. For baked goods, part of each order pays for ingredients and bakery costs and the kids earn the rest. Custom orders put more toward the trip. This is a family fundraiser, not a charity, so payments aren't tax-deductible.</p>
+    <p><b>About our baked goods:</b> Made in a home kitchen that is not inspected by the Michigan Department of Agriculture and Rural Development. Ingredient and allergen information is on every label. Just ask if you have questions.</p>
+    <p><b>About our kids:</b> To protect their privacy, we don't share their names or photos online.</p>
+  </div>
+</main>
+
+<footer class="sans">
+  <a href="/">The Whiskered Woods</a> &middot; Zeeland, Michigan &middot; Baked with love, one batch at a time
+</footer>
+
+<script>
+  (function(){
+    var el = document.getElementById('goal');
+    var goal = parseFloat(el.dataset.goal) || 0;
+    var raised = parseFloat(el.dataset.raised) || 0;
+    if (!goal) { el.style.display = 'none'; return; }
+    var fmt = function(n){ return '$' + Math.round(n).toLocaleString(); };
+    document.getElementById('raised').textContent = fmt(raised);
+    document.getElementById('goalAmt').textContent = fmt(goal);
+    var pct = Math.min(100, (raised / goal) * 100);
+    requestAnimationFrame(function(){ document.getElementById('fill').style.width = pct + '%'; });
+  })();
+</script>
+</body>
+</html>
